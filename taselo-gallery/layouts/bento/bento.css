@@ -1,0 +1,2 @@
+/*! Readable source: https://github.com/taselo/taselo-gallery */
+.tsl-gal--flow.tsl-gal--bento .tsl-gal__list{justify-content:center}.tsl-gal--flow.tsl-gal--bento .tsl-gal__item{max-inline-size:calc(var(--tsl-screen, 100svh) * 0.8 * var(--tsl-ratio))}.tsl-gal--flow.tsl-gal--natural.tsl-gal--bento .tsl-gal__item{max-inline-size:calc(var(--tsl-screen, 100svh) * 0.8 * var(--r, 1))}
