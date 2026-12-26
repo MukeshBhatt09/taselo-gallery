@@ -15,7 +15,7 @@
  *
  * @package Taselo\Gallery
  */
-
+// Git practice change
 defined( 'ABSPATH' ) || exit;
 
 const TASELO_GALLERY_VERSION = '1.2.6';
