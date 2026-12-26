@@ -17,7 +17,7 @@
  */
 // Git practice change
 defined( 'ABSPATH' ) || exit;
-
+// Research branch test
 const TASELO_GALLERY_VERSION = '1.2.6';
 const TASELO_GALLERY_FILE    = __FILE__;
 
